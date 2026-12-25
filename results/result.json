@@ -1,0 +1,17 @@
+{
+ "name": "wslb_gce",
+ "group": "WSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above cross entropy on the noisy labels",
+ "metric": "clean test top-1 (36 classes)",
+ "value": 0.9024,
+ "chance": 0.7734,
+ "first10_loss": 1.11605,
+ "last10_loss": 0.61287,
+ "gpu_h": 0.019,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 06:47",
+ "notes": "Generalized Cross Entropy (Zhang & Sabuncu 2018): L_q = (1 - p_y^q) / q, q = 0.7; actual label noise 0.391; 4000 steps; seed 777"
+}
